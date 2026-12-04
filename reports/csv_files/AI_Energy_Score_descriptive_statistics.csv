@@ -1,0 +1,12 @@
+task,n,mean,median,std,minimum,maximum,mean_to_median_ratio
+Sentence Similarity,19,1.26,0.59,1.71,0.11,5.22,2.14
+Text Classification,13,4.39,0.8,7.88,0.22,27.79,5.49
+Image Classification,23,1.01,0.83,0.63,0.3,2.64,1.22
+Question Answering,18,22.55,0.99,46.73,0.06,178.13,22.78
+Object Detection,7,3.36,3.28,2.2,1.0,7.98,1.02
+Summarization,11,6.94,3.52,9.97,0.78,34.81,1.97
+ASR,13,22.11,16.55,25.16,0.62,86.68,1.34
+Text Generation,62,253.87,18.77,627.82,1.31,3426.38,13.53
+Image Captioning,10,104.81,101.74,53.51,45.75,179.93,1.03
+Image Generation,12,519.04,353.81,460.94,186.81,1639.85,1.47
+Reasoning,18,6146.96,5412.47,5277.65,266.73,18992.36,1.14
